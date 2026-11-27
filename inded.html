@@ -8,7 +8,29 @@
 </head>
 
 <body>
+  <style>
+  .center{
+    left:50%;
+    top:50%;
+  }
   
+  .centerPoint{
+    position:absolute;
+transform:translate(-50%, -50%);
+  }
+  
+</style>
+
+  <!--Tab to edit-->
+
+  <img id="treePpl" class="center centerPoint" src="assets/images/tree.png" style="width:100vw;max-width:800px;">
+<script type="text/javascript" charset="utf-8">
+  let treeImg = document.findElementById("treePpl");
+  treeImg.addEventListener("click", () => {
+    treeImg.src = "assets/images/treeWithPpl.png";
+  })
+</script>
+
 </body>
 
 </html>
